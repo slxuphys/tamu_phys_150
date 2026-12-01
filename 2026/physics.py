@@ -1,6 +1,5 @@
 import numpy as np 
 
-c=3e8
 
 class Ball:
     def __init__(self,x=0,v=0,t=0):
